@@ -1,0 +1,24 @@
+
+import pandas as pd
+
+INPUT_FILE = "gp_candidates.xlsx"
+OUTPUT_FILE = "gp_all_candidates.fasta"
+
+# Читаем Excel
+df = pd.read_excel(INPUT_FILE)
+
+# Сохраняем все последовательности в FASTA
+with open(OUTPUT_FILE, "w", encoding="utf-8") as fasta:
+    for i, row in df.iterrows():
+        header = (
+            f">GP_candidate_{i+1}_"
+            f"pos{row['Start']}-{row['End']}_"
+            f"len{row['Length']}_"
+            f"score{row['Mean_score']:.4f}"
+        )
+
+        fasta.write(header + "\n")
+        fasta.write(str(row["Sequence"]) + "\n")
+
+print(f"Готово! Сохранено {len(df)} последовательностей.")
+print(f"Файл: {OUTPUT_FILE}")
