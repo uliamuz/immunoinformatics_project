@@ -1,4 +1,3 @@
-
 import pandas as pd
 
 EXCEL_FILE = input("Название Excel-файла: ")
@@ -29,11 +28,10 @@ with open(FASTA_FILE, "r", encoding="utf-8") as file:
     if header is not None:
         fasta_sequences[header] = "".join(sequence)
 result = []
-missing = []
+i = 1
 
 for _, row in df.iterrows():
 
-    i = 1
     protein_name = str(row["Protein description"])
     peptide = fasta_sequences.get(protein_name)
 
