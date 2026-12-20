@@ -1,0 +1,7 @@
+"Protein","Sequence Length","Gluten allergens (# of Q-repeats)","# of 3x6-mer overlaps","Best known allergen hit name","Species","Number of known allergen hits","Best hit UniProt/NCBI","Best hit SUPFAM","Best hit Pfam","Best hit InterPro","Best hit IgE prevalence","Best hit Allergen info","% identity linear 80 aa window","% identity 3D epitope","Result","Comment","% identity to closest human hit","% identity to closest low-allergen hit"
+"AWW14922.1_pos72-89_len18_score0.0442/1-18","20","0","0","No significant hit (E-value threshold 0.001)","-","0","-","-","-","-","-","-","-","-","no evidence","no hits","-","-"
+"AWW14922.1_pos72-87_len16_score0.0440/1-16","20","0","0","No significant hit (E-value threshold 0.001)","-","0","-","-","-","-","-","-","-","-","no evidence","no hits","-","-"
+"AWW14922.1_pos74-93_len20_score0.0448/1-20","20","0","0","No significant hit (E-value threshold 0.001)","-","0","-","-","-","-","-","-","-","-","no evidence","no hits","-","-"
+"AWW14922.1_pos74-89_len16_score0.0445/1-16","20","0","0","No significant hit (E-value threshold 0.001)","-","0","-","-","-","-","-","-","-","-","no evidence","no hits","-","-"
+"AWW14922.1_pos91-106_len16_score0.0391/1-16","20","0","0","No significant hit (E-value threshold 0.001)","-","0","-","-","-","-","-","-","-","-","no evidence","no hits","-","-"
+"AWW14922.1_pos69-88_len20_score0.0426/1-20","20","0","0","No significant hit (E-value threshold 0.001)","-","0","-","-","-","-","-","-","-","-","no evidence","no hits","-","-"
