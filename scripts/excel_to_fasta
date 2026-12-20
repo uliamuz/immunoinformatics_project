@@ -1,13 +1,11 @@
 
 import pandas as pd
 
-INPUT_FILE = "gp_candidates.xlsx"
-OUTPUT_FILE = "gp_all_candidates.fasta"
+INPUT_FILE = input()
+OUTPUT_FILE = input()
 
-# Читаем Excel
 df = pd.read_excel(INPUT_FILE)
 
-# Сохраняем все последовательности в FASTA
 with open(OUTPUT_FILE, "w", encoding="utf-8") as fasta:
     for i, row in df.iterrows():
         header = (
@@ -19,6 +17,3 @@ with open(OUTPUT_FILE, "w", encoding="utf-8") as fasta:
 
         fasta.write(header + "\n")
         fasta.write(str(row["Sequence"]) + "\n")
-
-print(f"Готово! Сохранено {len(df)} последовательностей.")
-print(f"Файл: {OUTPUT_FILE}")
