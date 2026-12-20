@@ -33,19 +33,12 @@ missing = []
 
 for _, row in df.iterrows():
 
+    i = 1
     protein_name = str(row["Protein description"])
-
     peptide = fasta_sequences.get(protein_name)
 
-    if peptide is None:
-        missing.append(protein_name)
-        continue
-
-    candidate_id = "".join(
-        char for char in str(row["#"]) if char.isalnum()
-    )
-
-    result.append((f"Candidate{candidate_id}", peptide))
+    result.append((f"Candidate{i}", peptide))
+    i += 1
 
 with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
     for name, peptide in result:
