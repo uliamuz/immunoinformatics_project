@@ -100,3 +100,9 @@ BepiPred оценивает каждый аминокислотный остат
 | NP | EYLPVGPAVMNLKVEN | 0.1886 | 0.6403 | 5 ак |
 | NSs | VDLKSVAMNANTVRLEPSLG | 0.1875 | 1.0127 | да |
 
+## Сборка мультиэпитопной вакцинной конструкции
+В оригинальной статье использована следующая архитектура:
+
+**β-defensin-3 -> EAAAK -> CTL (AAY linker) -> HTL (GPGPG linker) -> B-cell (KK linker) -> His-tag**
+
+Мы придерживались той же схемы. Скрипт для сборки: [scripts/build_vaccine.py](scripts/build_vaccine.py). Итоговая аминоксилотная последовательность находится в файле [data/vaccine/vaccine_construct.fasta](data/vaccine/vaccine_construct.fasta)
