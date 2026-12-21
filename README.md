@@ -91,3 +91,12 @@ BepiPred оценивает каждый аминокислотный остат
 У BepiPred 3.0 порог 0,1512 установлен авторами модели как значение по умолчанию. Он используется для разделения аминокислотных остатков на предполагаемые эпитопные и неэпитопные. Поэтому были отобраны эпитопы, у которых средний linear epitope score больше 0,1512. Для GP таких эпитов не было, поэтому были выбраны 33 лучших эпитопа длиной 16, 33 длиной 18 и 34 длиной 20. У RdRp у всех эпитопов средняя оценка совсем низкая (самая лучшая - 0,0037), поэтому они были исключены из дальнейшего анализа.
 
 Отобранные эпитопы были проверены на антигенность с помощью VaxiJen 2.0: target organism — virus. Результаты представлены в папке [data/BepiPred/VaxiJen](data/BepiPred/VaxiJen). Пептиды, у которых score оказался больше 0.5, были отобраны (использовались скрипты [excel_to_fasta](scripts/excel_to_fasta) и [excel_to_fasta_antigens.py](scripts/excel_to_fasta_antigens.py)) и протестированы на аллергенность с помощью AllerCatPro 2.0 (результаты в папке [data/BepiPred/AllerCatPro](data/BepiPred/AllerCatPro), все эпитопы прошли проверку) и на токсичность с помощью ToxinPred ([data/BepiPred/ToxinPred](data/BepiPred/ToxinPred), так же все прошли проверку).
+
+В итоге для каждого белка было выбрано по одному эпитопу с высокими значениями Prediction score и Antigenicity score:
+
+| Protein |	Epitope | Prediction score | Antigenicity score | Совпадение со статьёй |
+| --- | --- | ---| --- | --- |
+| GP | GQRGGRSQVSYYPAENSY | 0.0442 | 0.6380 | нет |
+| NP | EYLPVGPAVMNLKVEN | 0.1886 | 0.6403 | 5 ак |
+| NSs | VDLKSVAMNANTVRLEPSLG | 0.1875 | 1.0127 | да |
+
