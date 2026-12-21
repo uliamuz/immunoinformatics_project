@@ -62,7 +62,9 @@ construct = (
     + adjuvant_block
     + ADJUVANT_LINKER
     + ctl_block
+    + CTL_LINKER
     + htl_block
+    + HTL_LINKER
     + bcell_block
     + HIS_TAG
 )
