@@ -105,4 +105,13 @@ BepiPred оценивает каждый аминокислотный остат
 
 **β-defensin-3 -> EAAAK -> CTL (AAY linker) -> HTL (GPGPG linker) -> B-cell (KK linker) -> His-tag**
 
-Мы придерживались той же схемы. Скрипт для сборки: [scripts/build_vaccine.py](scripts/build_vaccine.py). Итоговая аминоксилотная последовательность находится в файле [data/vaccine/vaccine_construct.fasta](data/vaccine/vaccine_construct.fasta)
+Мы придерживались той же схемы. Скрипт для сборки: [scripts/build_vaccine.py](scripts/build_vaccine.py). Итоговая аминоксилотная последовательность находится в файле [data/vaccine/vaccine_construct.fasta](data/vaccine/vaccine_construct.fasta).
+
+Затем полученная конструкция была проанализирована с помощью ProtParam. Основные физикохимические параметры представлены в таблице:
+
+| Number of amino acids | Molecular weight |	Theoretical pI | Instability index(< 40) | Aliphatic index | GRAVY |
+| --- | --- | --- | --- | --- | --- |
+| 223 | 24407,35 | 10,07 | 36,81 | 76,91 | -0,367 |
+
+Теоретическая изоэлектрическая точка - 10,07. Последовательность содержит 12 отрицательно и 35 положительно заряженых аминокислот.
+
