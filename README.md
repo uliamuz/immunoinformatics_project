@@ -121,3 +121,4 @@ BepiPred оценивает каждый аминокислотный остат
 ![pLDDT](data/vaccine/ColabFold/test_5d4dd/test_5d4dd_plddt.png)
 
 Выбранная структура была уточнена с помощью GalaxyRefine ([data/vaccine/GalaxyWEB](data/vaccine/GalaxyWEB)). По значениям MolProbity (общая оценка геометрического качества), Clash score (количество стерических столкновений), Poor rotamers	(доля некорректных конформаций боковых цепей) и Rama favored (доля остатков в предпочтительных областях) была выбрана [уточнённая модель 1](data/vaccine/GalaxyWEB/model_1.pdb). Все значения приведены в таблице [GalaxyWEB values.xlsx](data/vaccine/GalaxyWEB/GalaxyWEB_values.xlsx)
+![model](data/vaccine/color_model.png)
