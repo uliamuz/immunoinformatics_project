@@ -135,7 +135,7 @@ BepiPred оценивает каждый аминокислотный остат
 ![quality](data/vaccine/ProSA/local_quality.png)
 
 [Последовательность кДНК](data/vaccine/vaccine.txt) вакцины была получена с помощью Java Codon Adaptation Tool, кодоны адаптированы для человека. Перед геном добавлена последовательность Козак (GCCACC) и на концах кДНК добавлены сайты рестрикции HindIII (AAGCTT) и EcorI (GAATTC) для вставки в вектор [pVAX1](https://www.snapgene.com/plasmids/mammalian_expression_vectors/pVAX1). С помощью SnapGene была получена [конструкция](data/vaccine/pVAX1-vaccine.dna) вакцина + вектор.
-
+![ma](data/vaccine/pVAX1-vaccine_Map.png)
 
 
 ## Докинг конструкции с рецептором TLR-3
