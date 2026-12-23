@@ -134,7 +134,7 @@ BepiPred оценивает каждый аминокислотный остат
 ![z](data/vaccine/ProSA/zplot.png)
 ![quality](data/vaccine/ProSA/local_quality.png)
 
-[Последовательность кДНК](data/vaccine/vaccine.txt) вакцины была получена с помощью Java Codon Adaptation Tool, кодоны адаптированы для человека. Перед геном добавлена последовательность Козак (GCCACC) и на концах кДНК добавлены сайты рестрикции HindIII (AAGCTT) и EcorI (GAATTC) для вставки в вектор.
+[Последовательность кДНК](data/vaccine/vaccine.txt) вакцины была получена с помощью Java Codon Adaptation Tool, кодоны адаптированы для человека. Перед геном добавлена последовательность Козак (GCCACC) и на концах кДНК добавлены сайты рестрикции HindIII (AAGCTT) и EcorI (GAATTC) для вставки в вектор [pVAX1](https://www.snapgene.com/plasmids/mammalian_expression_vectors/pVAX1).
 
 
 
