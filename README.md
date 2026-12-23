@@ -134,6 +134,8 @@ BepiPred оценивает каждый аминокислотный остат
 ![z](data/vaccine/ProSA/zplot.png)
 ![quality](data/vaccine/ProSA/local_quality.png)
 
+[Последовательность кДНК](data/vaccine/vaccine.txt) вакцины была получена с помощью Java Codon Adaptation Tool, кодоны адаптированы для человека.
+
 
 
 ## Докинг конструкции с рецептором TLR-3
